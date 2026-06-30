@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Grey-500: hsl(0, 0%, 50%);
+    --Grey-700: hsl(0, 0%, 20%);
+    --Grey-800: hsl(0, 0%, 12%);
+    --Grey-900: hsl(0, 0%, 8%);
+/* font: ; */
+
+    
+
+}
+
+@font-face {
+    font-family: 'inter-bold';
+    src: url('../fonts/Inter-Bold.ttf') format('truetype');
+    /* font-weight: bold; */
+    /* font-style: normal; */
+}
+@font-face {
+    font-family: 'inter-regular';
+    src: url('../fonts/Inter-Regular.ttf') format('truetype');
+    /* font-weight: bold; */
+    /* font-style: normal; */
+}
+@font-face {
+    font-family: 'inter-semi-bold';
+    src: url('../fonts/Inter-SemiBold.ttf') format('truetype');
+    /* font-weight: bold; */
+    /* font-style: normal; */
+}
+body{
+    font-family: 'inter-regular';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Grey-900);
+}
+.container img{
+    width: 120px;
+    border-radius: 50%;
+    padding: 15px;
+}
+.container{
+    width: 400px;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:var(--Grey-800);
+    flex-direction: column;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+}
+.container h1{
+    font-size: 18px;
+    color: var(--White);
+    font-family: 'inter-bold';
+}
+.location{
+    color: var(--Green);
+    font-size: 12px;
+    padding: 15px;
+    font-family: 'inter-semi-bold';
+}
+.bio{
+    color: var(--Grey-500);
+    font-size: 12px;
+    /* padding: 10px; */
+    text-align: center;
+}
+.socials{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    list-style: none;
+}
+.socials li{
+    width: 280px;
+    height: 40px;
+    background-color: var(--Grey-700);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: var(--White);
+}
+.socials li a{
+    text-decoration: none;
+    color: var(--White);
+    font-size: 12px;
+    font-family: 'inter-semi-bold';
+}
